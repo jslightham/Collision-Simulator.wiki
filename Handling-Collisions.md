@@ -10,6 +10,7 @@ Solving 2D collisions given only the initial velocity vectors is difficult, so f
 
 If angle phi = the angle of the collision, and theta = the angle of the velocity of the respective particle:
 ![](https://i.ibb.co/q1j4KYt/Picture4.png)
+
 Values for particle 2 can be solved by replacing all 1's with 2. 
 
 # 3. Calculate final velocities
@@ -20,6 +21,7 @@ Using the rotated values the collision can be calculated along a 1D axis. The co
 ![](https://i.ibb.co/GCpv4L9/Capture4.png)
 To know the final x and y velocities with respect to the canvas, the calculated final velocities must be rotated back.  To do this, the x and y components of the collision vectors must be added. For the x-direction, the x component of the x rotated collision and x component of the y rotated collision velocity will be added: 
 ![](https://i.ibb.co/4Z0VrqS/Capture2.png)
+
 Note: pi/2 is added since the y component is at a 90-degree angle from phi and the x component. 
 
 The y-value can be found by adding the y component of the x rotated collision velocity, and the y component of the y rotated collision velocity. This is the equation:
