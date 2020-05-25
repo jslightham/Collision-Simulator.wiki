@@ -17,8 +17,11 @@ Values for particle 2 can be solved by replacing all 1's with 2.
 Using the rotated values the collision can be calculated along a 1D axis. The collision will be calculated along the x-axis, and the values along the y-axis will remain the same. Since this is an elastic collision, both kinetic energy and momentum are conserved. Thus we can use the below formula:
 ![](https://i.ibb.co/1L5TXkT/Capturre.png)
 
+Values for particle 2 can be solved by replacing all 1's with 2.
+
 # 4. Rotate back frame of reference
 ![](https://i.ibb.co/GCpv4L9/Capture4.png)
+
 To know the final x and y velocities with respect to the canvas, the calculated final velocities must be rotated back.  To do this, the x and y components of the collision vectors must be added. For the x-direction, the x component of the x rotated collision and x component of the y rotated collision velocity will be added: 
 ![](https://i.ibb.co/4Z0VrqS/Capture2.png)
 
